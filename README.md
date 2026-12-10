@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+This is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile
+
+- 🔭 I’m currently working on git course
+
 <!--
 **fer17852005/fer17852005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
